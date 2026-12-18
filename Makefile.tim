@@ -19,6 +19,8 @@ all: \
 	iso/images/characters/tinky/main.arc \
 	iso/images/characters/guardian/main.arc \
 	iso/images/stages/vecindad/back.arc \
+	iso/images/stages/cr7/back.arc \
+	iso/images/characters/cristiano/main.arc \
 	iso/images/characters/chavo/main.arc \
 	iso/images/characters/chavo2/main.arc \
 	iso/images/characters/asustado/main.arc \
@@ -80,6 +82,10 @@ iso/images/stages/vecindad/back.arc: iso/images/stages/vecindad/back0.tim iso/im
 iso/images/characters/chavo/main.arc: iso/images/characters/chavo/chavo0.tim iso/images/characters/chavo/chavo1.tim iso/images/characters/chavo/chavo2.tim
 iso/images/characters/chavo2/main.arc: $(addprefix iso/images/characters/chavo2/c2p,$(addsuffix .tim,0 1 2 3 4 5 6 7 8))
 iso/images/characters/luigi/main.arc: iso/images/characters/luigi/luigi0.tim iso/images/characters/luigi/luigi1.tim
+
+# CR7 (SIU)
+iso/images/stages/cr7/back.arc: iso/images/stages/cr7/back0.tim
+iso/images/characters/cristiano/main.arc: $(addprefix iso/images/characters/cristiano/,$(addsuffix .tim,idle0 idle1 idle2 left down up right))
 iso/images/characters/asustado/main.arc: $(addprefix iso/images/characters/asustado/asu,$(addsuffix .tim,0 1 2 3))
 iso/images/characters/toma/main.arc: $(addprefix iso/images/characters/toma/tom,$(addsuffix .tim,0 1 2 3))
 iso/images/characters/quico/main.arc: $(addprefix iso/images/characters/quico/qui,$(addsuffix .tim,0 1 2))

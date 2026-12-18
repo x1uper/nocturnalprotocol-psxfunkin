@@ -133,3 +133,18 @@
 		
 		StageId_SuVecindad, 0
 	},
+	{ //StageId_Cr7
+		//Characters
+		{"\\CHAR\\BF.CHR;1",        FIXED_DEC(60,1),   FIXED_DEC(100,1)},
+		{"\\CHAR\\CRISTIANO.CHR;1", FIXED_DEC(-100,1), FIXED_DEC(100,1)},
+		{NULL,                       FIXED_DEC(0,1),    FIXED_DEC(-10,1)},
+		
+		//Stage background
+		Back_Cr7_New,
+		
+		//Song info
+		5, 1,
+		XA_Cr7, 0,
+		
+		StageId_Cr7, 0
+	},

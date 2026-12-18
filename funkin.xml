@@ -85,6 +85,15 @@
 				<file name = "4.1h.cht" type = "data" source = "iso/data/songs/suvecindad/suvecindad.cht"/>
 			</dir>
 
+			<!-- Week5 assets (CR7) -->
+			<dir name = "week5">
+				<file name = "back.arc" type = "data" source = "iso/images/stages/cr7/back.arc"/>
+				
+				<file name = "5.1e.cht" type = "data" source = "iso/data/songs/cr7/cr7.cht"/>
+				<file name = "5.1n.cht" type = "data" source = "iso/data/songs/cr7/cr7.cht"/>
+				<file name = "5.1h.cht" type = "data" source = "iso/data/songs/cr7/cr7.cht"/>
+			</dir>
+
 			<!-- Character assets -->
 			<dir name = "char">
 				<!-- Boyfriend assets -->
@@ -131,6 +140,10 @@
 				<file name = "quico.arc" type = "data" source = "iso/images/characters/quico/main.arc"/>
 				<file name = "gfchavo.chr" type = "data" source = "iso/data/characters/gfchavo.chr"/>
 
+				<!-- Cristiano assets (CR7) -->
+				<file name = "cristiano.chr" type = "data" source = "iso/data/characters/cristiano.chr"/>
+				<file name = "cristiano.arc" type = "data" source = "iso/images/characters/cristiano/main.arc"/>
+
 				<!-- BF Luigi assets -->
 				<file name = "luigi.chr" type = "data" source = "iso/data/characters/luigi.chr"/>
 				<file name = "luigi.arc" type = "data" source = "iso/images/characters/luigi/main.arc"/>
@@ -166,6 +179,7 @@
 				<file name = "week3b.mus" type = "xa" source = "iso/songs/week3b.mus"/>
 				<file name = "week3c.mus" type = "xa" source = "iso/songs/week3c.mus"/>
 				<file name = "week4a.mus" type = "xa" source = "iso/songs/week4a.mus"/>
+				<file name = "week5a.mus" type = "xa" source = "iso/songs/week5a.mus"/>
 			</dir>
 			
 			<!-- Dummy sectors -->

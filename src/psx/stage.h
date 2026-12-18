@@ -49,6 +49,7 @@ typedef enum
 	StageId_Palmas,
 	StageId_Amarre,
 	StageId_SuVecindad,
+	StageId_Cr7,
 	
 	StageId_Max
 } StageId;
@@ -299,3 +300,4 @@ void Stage_Tick(void);
 
 #include "stages/ftbb.h"
 #include "stages/vecindad.h"
+#include "stages/cr7.h"

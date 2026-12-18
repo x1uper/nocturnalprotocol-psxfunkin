@@ -25,6 +25,8 @@ static const XA_TrackDef xa_tracks[] = {
 	{XA_Week3C, XA_LENGTH(16573)}, //XA_Amarre
 	//WEEK4A.XA (El Chavo del 8)
 	{XA_Week4A, XA_LENGTH(16771)}, //XA_SuVecindad
+	//WEEK5A.XA (CR7)
+	{XA_Week5A, XA_LENGTH(8890)}, //XA_Cr7
 };
 
 static const char *xa_paths[] = {

@@ -20,6 +20,7 @@ typedef enum
   XA_Week3B, //WEEK3B.XA
   XA_Week3C, //WEEK3C.XA
   XA_Week4A, //WEEK4A.XA
+  XA_Week5A, //WEEK5A.XA
   
   XA_Max,
 } XA_File;
@@ -42,6 +43,8 @@ typedef enum
   XA_Amarre,
   //WEEK4A.XA (El Chavo del 8)
   XA_SuVecindad,
+  //WEEK5A.XA (CR7)
+  XA_Cr7,
   
   XA_TrackMax,
 } XA_Track;

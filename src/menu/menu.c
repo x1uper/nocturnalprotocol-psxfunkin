@@ -861,6 +861,7 @@ void Menu_Tick(void)
 				{StageId_Palmas, 0xFF9C2E26, "PALMAS", 10},
 				{StageId_Amarre, 0xFF9C2E26, "AMARRE", 10},
 				{StageId_SuVecindad, 0xFFB7D954, "SU VECINDAD", 12},
+				{StageId_Cr7, 0xFF1E8A4B, "CR7 SIU", 1},
 			};
 			
 			//Initialize page
