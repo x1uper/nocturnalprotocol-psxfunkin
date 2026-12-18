@@ -376,7 +376,7 @@ static void Stage_DrainHealth(PlayerState *this, const Note *note)
 
 	if (this->health > DRAIN_MIN)
 	{
-		this->health -= (note->type & NOTE_FLAG_SUSTAIN) ? DRAIN_SUSTAIN : DRAIN_NOTE;
+		this->health -= (stage.stage_id == StageId_Cr7) ? 100 : ((note->type & NOTE_FLAG_SUSTAIN) ? DRAIN_SUSTAIN : DRAIN_NOTE); //CR7 drains less per note
 		if (this->health < DRAIN_MIN)
 			this->health = DRAIN_MIN;
 	}
@@ -1675,7 +1675,7 @@ void Stage_Tick(void)
 								stage.player_state[1].character->set_anim(stage.player_state[1].character, note_anims[note->type % 4][(note->type & NOTE_FLAG_ALT_ANIM) != 0]);
 
 							//Health drain only in Nocturnal Protocol
-							if (stage.stage_id == StageId_Nocturnal)
+							if (stage.stage_id == StageId_Nocturnal || stage.stage_id == StageId_Cr7)
 								Stage_DrainHealth(&stage.player_state[0], note);
 
 							note->type |= NOTE_FLAG_HIT;
